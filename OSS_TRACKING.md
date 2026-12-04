@@ -22,3 +22,6 @@ Tracking only; never merge this branch or base contribution PRs on it.
 ## 2026-12-04 — revised workflow
 - User removed the maintainer-authorship eligibility restriction; all issue authors may qualify. Repository-specific approval, no duplicate/claimed work, independent PR base, tests and CI gates remain unchanged.
 - The hourly schedule is read-only PR status notification; no repository writes, implementation, CI triggers, reviews or tracking updates from the schedule. Implementation, validation and PR creation are separate interactive work.
+
+## 2026-12-04 — cycle 84
+- Cycle 84: #108856 explicitly depends on open #108445; #108632 links #108471; #108115 has #108116; #108262 marked Not a priority. Current contributing guide requires Help Wanted and accepted proposal before PR. Search for open unassigned Help Wanted returned no results. No proposal or source changes.
